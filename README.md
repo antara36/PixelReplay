@@ -94,6 +94,9 @@ A Clear Board operation is recorded as one action containing each colored cell c
 ## Live Demo
 Live site:  https://antara36.github.io/PixelReplay/
 
+## Source Code
+https://github.com/antara36/PixelReplay.git
+
 ## Deploying Your Own Copy
 1. Fork or clone this repository.
 2. Go to **Settings → Pages** in your GitHub repository.
