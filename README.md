@@ -89,7 +89,8 @@ A Clear Board operation is recorded as one action containing each colored cell c
 ![No console errors](screenshots/Console.png)
 
 ## Screen Recording
-![Demo](screenshots/Demo.mp4)
+[![Demo](screenshots/Demo.mp4)](https://github.com/user-attachments/assets/86a91b22-8a6b-4572-b9d8-c32a25a620cc
+)
 
 ## Live Demo
 Live site:  https://antara36.github.io/PixelReplay/
