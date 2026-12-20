@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffd6e7"><title>PixelReplay — Pixel Art Studio</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body><main class="app">
+<header><a class="brand" href="#"><span class="logo">▦</span><span>PIXEL<span class="mint">REPLAY</span><small>16 × 16 PIXEL ART STUDIO</small></span></a></header>
+<section class="intro"><div><p class="eyebrow">YOUR MINI CREATIVE WORKSPACE</p><h1>Make it <em>pixel perfect.</em></h1><p class="sub">Paint a tiny world, step back through your edits, then watch every stroke come to life.</p></div><div class="count"><b>256</b><span>PIXELS<br>ON CANVAS</span></div></section>
+<section class="layout">
+<aside class="panel tools"><p class="eyebrow">01 / TOOLS</p><h2>Toolbox</h2>
+<div class="toolrow"><button data-tool="brush" class="tool active" aria-pressed="true">✎ <span>Brush</span><kbd>B</kbd></button><button data-tool="eraser" class="tool" aria-pressed="false">◩ <span>Eraser</span><kbd>E</kbd></button></div>
+<div class="rule"><div class="label">COLOR PALETTE <b id="selectedHex">#F26B5B</b></div><div class="palette" id="palette">
+<button class="swatch selected" data-color="#F26B5B" style="--c:#F26B5B" aria-label="Coral"></button><button class="swatch" data-color="#F5B84B" style="--c:#F5B84B" aria-label="Yellow"></button><button class="swatch" data-color="#F5E6A8" style="--c:#F5E6A8" aria-label="Cream"></button><button class="swatch" data-color="#78C6A3" style="--c:#78C6A3" aria-label="Mint"></button><button class="swatch" data-color="#4DA6A8" style="--c:#4DA6A8" aria-label="Teal"></button><button class="swatch" data-color="#5B8DEF" style="--c:#5B8DEF" aria-label="Blue"></button><button class="swatch" data-color="#9B83D5" style="--c:#9B83D5" aria-label="Violet"></button><button class="swatch" data-color="#E58AB3" style="--c:#E58AB3" aria-label="Pink"></button><button class="swatch" data-color="#F2F3F5" style="--c:#F2F3F5" aria-label="White"></button><button class="swatch" data-color="#AAB3C5" style="--c:#AAB3C5" aria-label="Silver"></button><button class="swatch" data-color="#596579" style="--c:#596579" aria-label="Slate"></button><button class="swatch" data-color="#222B3B" style="--c:#222B3B" aria-label="Ink"></button></div>
+<label class="custom">◉ Custom color <input id="customColor" type="color" value="#F26B5B"></label></div>
+<div class="rule"><div class="label">HISTORY <b id="historyCount">0 edits</b></div><div class="actions"><button id="undoButton" disabled>↶ Undo <kbd>Ctrl Z</kbd></button><button id="redoButton" disabled>↷ Redo <kbd>Ctrl Y</kbd></button></div></div>
+<p class="tip">✦ <span><b>Quick tip</b> Click and drag across the grid to create one undoable stroke.</span></p>
+</aside>
+<section class="panel canvaspanel"><div class="canvashead"><div><p class="eyebrow">02 / CANVAS</p><h2>Your artwork <span class="live">● LIVE</span></h2></div><div><button class="iconbtn" id="clearButton" title="Clear board" aria-label="Clear board">⌫</button> <button class="iconbtn" id="exportButton" title="Export PNG" aria-label="Export PNG">⇩</button></div></div>
+<div class="gridouter"><div class="gridframe"><div id="pixelGrid" class="pixelgrid" role="grid" aria-label="16 by 16 pixel art grid" aria-rowcount="16" aria-colcount="16"></div></div></div>
+<div class="canvasfoot"><span>● 16 × 16 GRID</span><span id="pixelCount">0 / 256 COLORED PIXELS</span><span id="activeToolLabel">BRUSH TOOL</span></div></section>
+<aside class="panel replay"><p class="eyebrow">03 / PLAYBACK</p><h2>Time-lapse</h2><div class="artpreview"><div class="miniart">▦</div><span>STROKE BY STROKE</span></div><p class="sub small">Rewind to a blank board and watch your artwork rebuild, one action at a time.</p>
+<div class="rule"><div class="label">REPLAY SPEED <b id="speedLabel">1×</b></div><div class="speeds"><button class="speed active" data-speed="1" aria-pressed="true">1×</button><button class="speed" data-speed="2" aria-pressed="false">2×</button><button class="speed" data-speed="4" aria-pressed="false">4×</button></div></div>
+<button id="replayButton" class="primary">▶ &nbsp; Replay artwork</button><button id="stopReplayButton" class="stop" disabled>Stop replay</button>
+<div class="rule progress"><div class="label">PLAYBACK PROGRESS <b id="progressText">READY</b></div><div class="track"><i id="progressBar"></i></div></div><p id="replayMessage" class="message" role="status" aria-live="polite">Your strokes will appear here in order.</p>
+</aside></section>
+<footer>PIXELREPLAY · CREATIVE TOOLS FOR TINY WORLDS <span>YOUR WORK IS SAVED IN THIS BROWSER</span></footer><div id="toast" class="toast" role="status" aria-live="polite"></div></main></body></html>
