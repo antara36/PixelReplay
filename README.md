@@ -76,10 +76,10 @@ A Clear Board operation is recorded as one action containing each colored cell c
 ![No console errors](screenshots/Console.png)
 
 ## Screen Recording
-![Demo](screenshots/demo.mp4)
+![Demo](screenshots/Demo.mp4)
 
 ## Live Demo
-Live site: https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+Live site:
 
 ## Deploying Your Own Copy
 1. Fork or clone this repository.
