@@ -61,25 +61,38 @@ A Clear Board operation is recorded as one action containing each colored cell c
 ## Screenshots
 
 1. Editor
+
 ![Full page editor](screenshots/FullPage.png)
+
 2. Eraser and custom colors
+
 ![Eraser tool](screenshots/Eraser.png)
+
 3. Undo / Redo history
+
 ![History count](screenshots/HistoryCount.png)
+
 4. Replay in progress
+
 ![Replay running](screenshots/PlaybackStopped.png)
+
 5. Replay complete
+
 ![Replay complete](screenshots/PlaybackProgress.png)
+
 6. Mobile view
+
 ![Mobile layout](screenshots/Mobile.png)
+
 7. Clean console
+
 ![No console errors](screenshots/Console.png)
 
 ## Screen Recording
 ![Demo](screenshots/Demo.mp4)
 
 ## Live Demo
-Live site:
+Live site:  https://antara36.github.io/PixelReplay/
 
 ## Deploying Your Own Copy
 1. Fork or clone this repository.
